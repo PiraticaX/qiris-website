@@ -1,4 +1,4 @@
-import qirisLogo from "../assets/qiris-logo.png";
+import qirisLogo from "../assets/logo.png";
 
 interface LogoProps {
   className?: string;
@@ -6,28 +6,20 @@ interface LogoProps {
   size?: number;
 }
 
-/**
- * QIRIS brand mark. Uses the supplied logo asset (white mark on a black
- * circular badge) at all sizes rather than redrawing it — per brief, the
- * original asset is never distorted or replaced.
- */
-export default function Logo({ className = "", showWordmark = true, size = 30 }: LogoProps) {
+export default function Logo({
+  className = "",
+  showWordmark = true,
+  size = 48,
+}: LogoProps) {
   return (
     <div className={`flex items-center gap-2.5 ${className}`}>
       <img
         src={qirisLogo}
         alt="QIRIS"
-        width={size}
-        height={size}
-        style={{ width: size, height: size }}
-        className="shrink-0 select-none"
+        className="h-auto w-auto shrink-0 select-none object-contain"
+        style={{ height: size, width: "auto" }}
         draggable={false}
       />
-      {showWordmark && (
-        <span className="font-display text-[1.15rem] font-medium tracking-tight leading-none text-paper">
-          QIRIS
-        </span>
-      )}
     </div>
   );
 }
