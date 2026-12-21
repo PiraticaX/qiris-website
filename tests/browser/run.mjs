@@ -391,12 +391,12 @@ await t('PDF-01..05', 'Whitepaper pipeline: empty state, add, list, search, open
   n.push('16 fixture PDFs (15 long names + 1 Unicode); draft and publish:false excluded; removal verified after rebuild');
 });
 
-await t('REV-06/07', 'The seven supplied whitepapers: listed with verified metadata; view/download serve the original bytes (root and subpath)', async (n) => {
+await t('REV-06/07', 'The published whitepapers: listed with verified metadata; view/download serve the original bytes', async (n) => {
   const crypto = await import('node:crypto');
-  const want = [['mcea.pdf', 'Multi-Channel Entanglement Based Authentication', '0001'], ['qepf.pdf', 'Quantum-Encoded Protein Fingerprints', '0002'], ['QEMSO.pdf', 'Quantum-Entangled Market Sentiment Oracle', '0003'], ['QVMS.pdf', 'Quantum Viral Mutation Simulator', '0004'], ['QPODT.pdf', 'Quantum Portfolio Optimization with Decoherence Tracking', '0005'], ['QNRB.pdf', 'Quantum Noise-Resilient Blockchain', '0006'], ['QDSP.pdf', 'Quantum Decoy Signature Protocol', '0007']];
+  const want = [['mcea.pdf', 'Multi-Channel Entanglement Based Authentication', '0001'], ['qepf.pdf', 'Quantum-Encoded Protein Fingerprints', '0002'], ['QEMSO.pdf', 'Quantum-Entangled Market Sentiment Oracle', '0003'], ['QVMS.pdf', 'Quantum Viral Mutation Simulator', '0004'], ['QPODT.pdf', 'Quantum Portfolio Optimization with Decoherence Tracking', '0005'], ['QNRB.pdf', 'Quantum Noise-Resilient Blockchain', '0006'], ['QDSP.pdf', 'Quantum Decoy Signature Protocol', '0007'], ['QIRIS-WP-0008-Mission-Planning-and-COA-Optimisation.pdf', 'Mission Planning and COA Optimisation', '0008'], ['QIRIS-WP-0009-Dynamic-Routing-Rerouting-and-Deconfliction.pdf', 'Dynamic Routing, Rerouting and Deconfliction', '0009'], ['QIRIS-WP-0010-Fleet-Swarm-and-Mission-Task-Allocation.pdf', 'Fleet Swarm and Mission Task Allocation', '0010'], ['QIRIS-WP-0011-Sensor-Tasking-Fusion-and-Track-Association.pdf', 'Sensor Tasking, Fusion and Track Association', '0011'], ['QIRIS-WP-0012-Threat-Prioritisation-and-Hypothesis-Selection.pdf', 'Threat Prioritisation and Hypothesis Selection', '0012']];
   const p = await page();
   await p.goto(BASE + 'whitepapers/', { waitUntil: 'load' });
-  ok(await p.locator('.wp-row').count() === 7, 'seven rows');
+  ok(await p.locator('.wp-row').count() === 12, 'twelve rows');
   const text = await p.locator('[data-wp-list]').textContent();
   for (const [f, title, num] of want) {
     ok(text.includes(title) && text.includes('Whitepaper ' + num), `${f} listed with number`);
@@ -418,7 +418,7 @@ await t('REV-06/07', 'The seven supplied whitepapers: listed with verified metad
   const idx = await (await fetch(BASE + 'assets/data/search-index.json')).json();
   ok(want.every(([f]) => idx.some((e) => e.p === '/whitepaper/' + encodeURIComponent(f))), 'all papers in search index');
   await p.context().close();
-  n.push('7/7 PDFs: titles, numbers, credit, application/pdf, SHA-256 identical to source; finance filter; search index');
+  n.push('12/12 PDFs: titles, numbers, credit, application/pdf, SHA-256 identical to source; finance filter; search index');
 });
 
 await t('REV-09/10/11', 'Entry sequence: plays on first homepage visit, never blocks, ends early on interaction, skips on revisit/anchor/reduced motion/no JS', async (n) => {

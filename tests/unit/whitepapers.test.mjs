@@ -121,14 +121,14 @@ test('files without metadata are listed with a filename title and flagged for ow
   assert.ok(warns.some((m) => /no metadata entry/.test(m)));
 });
 
-test('the seven supplied whitepapers are present, byte-identical in the manifest hash, with verified metadata', async () => {
+test('the published whitepapers are present, byte-identical in the manifest hash, with verified metadata', async () => {
   const dir = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../../whitepaper');
   const r = buildWhitepaperManifest(dir, { warn: () => {} });
-  const want = { 'mcea.pdf': ['0001', '2025-05-04', 9], 'qepf.pdf': ['0002', '2025-06-01', 9], 'QEMSO.pdf': ['0003', '2025-08-10', 7], 'QVMS.pdf': ['0004', '2025-08-20', 9], 'QPODT.pdf': ['0005', '2025-09-15', 7], 'QNRB.pdf': ['0006', '2025-09-30', 11], 'QDSP.pdf': ['0007', '2025-09-30', 12] };
+  const want = { 'mcea.pdf': ['0001', '2025-05-04', 9, 'Aion-IA'], 'qepf.pdf': ['0002', '2025-06-01', 9, 'Aion-IA'], 'QEMSO.pdf': ['0003', '2025-08-10', 7, 'Aion-IA'], 'QVMS.pdf': ['0004', '2025-08-20', 9, 'Aion-IA'], 'QPODT.pdf': ['0005', '2025-09-15', 7, 'Aion-IA'], 'QNRB.pdf': ['0006', '2025-09-30', 11, 'Aion-IA'], 'QDSP.pdf': ['0007', '2025-09-30', 12, 'Aion-IA'], 'QIRIS-WP-0008-Mission-Planning-and-COA-Optimisation.pdf': ['0008', '2026-12-22', 13, 'QIRIS'], 'QIRIS-WP-0009-Dynamic-Routing-Rerouting-and-Deconfliction.pdf': ['0009', '2026-12-22', 13, 'QIRIS'], 'QIRIS-WP-0010-Fleet-Swarm-and-Mission-Task-Allocation.pdf': ['0010', '2026-12-22', 12, 'QIRIS'], 'QIRIS-WP-0011-Sensor-Tasking-Fusion-and-Track-Association.pdf': ['0011', '2026-12-22', 11, 'QIRIS'], 'QIRIS-WP-0012-Threat-Prioritisation-and-Hypothesis-Selection.pdf': ['0012', '2026-12-22', 12, 'QIRIS'] };
   assert.equal(r.errors.length, 0, r.errors.join('; '));
   for (const [f, [n, date, pages]] of Object.entries(want)) {
     const p = r.papers.find((x) => x.filename === f);
-    assert.ok(p, f); assert.equal(p.paperNumber, n); assert.equal(p.date, date); assert.equal(p.pages, pages, f + ' pages'); assert.equal(p.publisher, 'Aion-IA');
+    assert.ok(p, f); assert.equal(p.paperNumber, n); assert.equal(p.date, date); assert.equal(p.pages, pages, f + ' pages'); assert.equal(p.publisher, want[f][3]);
     const crypto = await import('node:crypto');
     assert.equal(p.sha256, crypto.createHash('sha256').update(fs.readFileSync(path.join(dir, f))).digest('hex'));
   }
