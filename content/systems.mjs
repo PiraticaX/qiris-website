@@ -148,7 +148,7 @@ export default [
     lede: 'Q-Studio is a live quantum software product focused on circuit and algorithm design, execution workflows and scientific visualisation.',
     s: [['Scope', 'Q-Studio is an environment where researchers design circuits, pair them with code, simulate them and inspect results.'],
       ['Honest execution', 'Results should always state where they came from — simulator or hardware backend — and what noise model, if any, was applied.'],
-      ['Status', 'Live — Q-Studio is operational today. Its public product address will be linked here once QIRIS confirms it; until then, ask QIRIS for access. Product interfaces keep their own design; illustrations here are schematic, not screenshots.']],
+      ['Status', 'Live — Q-Studio is operational today. Access the Q-Studio product using the link above. Product interfaces keep their own design; illustrations here are schematic, not screenshots.']],
     rel: ['/technologies/quantum-algorithms/', '/systems/q-cortex/', '/systems/q-learning/'], cta: 'studio' }),
 
   Y({ path: '/systems/q-cortex/', nav: 'Q-CORTEX', title: 'Q-CORTEX', status: S.UNSPECIFIED, art: 'layers', cta: 'cortex',

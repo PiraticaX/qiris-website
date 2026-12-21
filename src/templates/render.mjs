@@ -45,8 +45,8 @@ ${noindex ? '<meta name="robots" content="noindex, nofollow">\n' : ''}${canonica
 ${canonical ? `<meta property="og:url" content="${esc(canonical)}">\n` : ''}<meta property="og:image" content="${esc(abs('/assets/brand/og-image.png'))}">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="${url('/assets/brand/favicon.ico')}" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="${url('/assets/brand/favicon-32.png')}">
+<link rel="icon" type="image/png" sizes="512x512" href="${url('/assets/brand/qiris-icon-512.png')}">
+<link rel="icon" type="image/svg+xml" sizes="any" href="${url('/assets/brand/favicon-qiris.svg')}">
 <link rel="apple-touch-icon" href="${url('/assets/brand/favicon-180.png')}">
 <link rel="preload" href="${url('/assets/fonts/Geist-Regular.woff2')}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${url('/assets/fonts/Geist-SemiBold.woff2')}" as="font" type="font/woff2" crossorigin>
@@ -206,6 +206,7 @@ ${footer()}
       <h1>${esc(route.h1)}</h1>
       <p class="lede">${esc(route.lede)}</p>
       ${status(route.status)}
+      ${route.path === '/systems/q-studio/' ? `<p><a class="btn" href="https://q-studio.qiris.in">Access Q-Studio${arrow('ext')}</a></p>` : ''}
     </div>
     ${art}
   </header>

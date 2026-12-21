@@ -122,8 +122,9 @@ test('release guards: insecure, placeholder, test-host and non-Formspree-shaped 
 });
 
 test('release guards: preview build without endpoint is allowed; production build is blocked until configured and reviewed', () => {
-  assert.equal(buildWith(() => {}).status, 0);
-  const r = buildWith(() => {}, {}, ['--production']);
+  const unconfigured = (s) => Object.assign(s.enquiry, { endpoint: '', providerConfigured: false, deliveryVerified: false });
+  assert.equal(buildWith(unconfigured).status, 0);
+  const r = buildWith(unconfigured, {}, ['--production']);
   assert.notEqual(r.status, 0);
   assert.match(r.stderr, /PRODUCTION: enquiry\.endpoint is empty/);
   assert.match(r.stderr, /providerConfigured must be true/);

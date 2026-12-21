@@ -20,9 +20,9 @@
   "enquiry": {
     "deliveryMode": "hosted",
     "provider": "Formspree",
-    "endpoint": "",
+    "endpoint": "https://formspree.io/f/xyejndyb",
     "recipient": "info@qiris.in",
-    "providerConfigured": false,
+    "providerConfigured": true,
     "privacyReviewed": false,
     "retentionReviewed": false,
     "deliveryVerified": false,

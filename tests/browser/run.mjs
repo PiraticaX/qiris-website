@@ -251,7 +251,15 @@ await t('NAV-03', 'Every published route returns 200 on a static host; unknown p
 // ---------------------------------------------------------------- FORMS (hosted delivery)
 const watchMail = (p) => { p.mailNav = []; p.on('request', (r) => { if (r.url().startsWith('mailto:')) p.mailNav.push(r.url()); }); p.on('framenavigated', (f) => { if (f.url().startsWith('mailto:')) p.mailNav.push(f.url()); }); };
 
-await t('FORM-00', 'No endpoint configured (current repo config): honest “not available yet” state, submit disabled, nothing sent, no mail client', async () => {
+await t('FORM-00', 'No endpoint configured (isolated fixture): honest “not available yet” state, submit disabled, nothing sent, no mail client', async () => {
+  const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'config/site.json'), 'utf8'));
+  Object.assign(cfg.enquiry, { endpoint: '', providerConfigured: false, deliveryVerified: false });
+  const cfgFile = path.join(TMP, 'site-unavailable.json');
+  fs.writeFileSync(cfgFile, JSON.stringify(cfg));
+  const HD = path.join(TMP, 'dist-unavailable');
+  build(HD, { QIRIS_SITE_CONFIG: cfgFile });
+  const { s, url: BASE } = await serve(HD);
+  const origin = new URL(BASE).origin;
   const p = await page(); watchMail(p);
   const reqs = []; p.on('request', (r) => reqs.push(r.url()));
   await p.goto(BASE + 'contact/?topic=crypt', { waitUntil: 'load' });
@@ -266,6 +274,7 @@ await t('FORM-00', 'No endpoint configured (current repo config): honest “not 
   ok((await p.locator('.mode-note.unavailable').textContent()).includes('info@qiris.in'), 'public address shown');
   await p.screenshot({ path: path.join(SHOTS, 'contact-unavailable.png') });
   await p.context().close();
+  await new Promise(resolve => s.close(resolve));
 });
 
 await t('FORM-01..08', 'Hosted mode (test-only mock endpoint): validation, pending, accepted, rejected, 429, 5xx, timeout, network failure, offline, duplicate click', async (n) => {
