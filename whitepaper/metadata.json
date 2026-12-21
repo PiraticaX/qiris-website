@@ -137,5 +137,50 @@
       "/technologies/quantum-cybersecurity/",
       "/research/cryptographic-systems/"
     ]
+  },
+  "QIRIS-WP-0008-Mission-Planning-and-COA-Optimisation.pdf": {
+    "publish": true,
+    "title": "Mission Planning and COA Optimisation",
+    "paperNumber": "0008",
+    "date": "2026-12-22",
+    "pages": 13,
+    "publisher": "QIRIS",
+    "category": "Applied computing"
+  },
+  "QIRIS-WP-0009-Dynamic-Routing-Rerouting-and-Deconfliction.pdf": {
+    "publish": true,
+    "title": "Dynamic Routing, Rerouting and Deconfliction",
+    "paperNumber": "0009",
+    "date": "2026-12-22",
+    "pages": 13,
+    "publisher": "QIRIS",
+    "category": "Applied computing"
+  },
+  "QIRIS-WP-0010-Fleet-Swarm-and-Mission-Task-Allocation.pdf": {
+    "publish": true,
+    "title": "Fleet Swarm and Mission Task Allocation",
+    "paperNumber": "0010",
+    "date": "2026-12-22",
+    "pages": 12,
+    "publisher": "QIRIS",
+    "category": "Applied computing"
+  },
+  "QIRIS-WP-0011-Sensor-Tasking-Fusion-and-Track-Association.pdf": {
+    "publish": true,
+    "title": "Sensor Tasking, Fusion and Track Association",
+    "paperNumber": "0011",
+    "date": "2026-12-22",
+    "pages": 11,
+    "publisher": "QIRIS",
+    "category": "Sensing"
+  },
+  "QIRIS-WP-0012-Threat-Prioritisation-and-Hypothesis-Selection.pdf": {
+    "publish": true,
+    "title": "Threat Prioritisation and Hypothesis Selection",
+    "paperNumber": "0012",
+    "date": "2026-12-22",
+    "pages": 12,
+    "publisher": "QIRIS",
+    "category": "Applied computing"
   }
 }
