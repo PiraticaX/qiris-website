@@ -95,7 +95,7 @@ function sense(P) {
     path('M538 396 L582 380', 'w'), // retro mirror at 45° (schematic)
     rect(310, 248, 74, 48, 'w'), line(347, 296, 347, 468), path('M384 272 H470', 's', { 'data-draw': '0.18 0.3' }), pulse('M384 272 H470', 0.2, 0.32, 0.25),
     label(310, 316, 'Laser delivery', { class: 'lbl tiny' }),
-    label(700, 330, 'Interrogation', { class: 'lbl tiny', 'data-fade': '0.22 0.3' }),
+    label(670, 330, 'Interrogation', { class: 'lbl tiny', 'data-fade': '0.22 0.3' }),
     h('g', { 'data-fade': '0.33 0.42' },
       part('readout', [230, 150],
         line(110, 210, 330, 210, 'a'), line(110, 90, 110, 210, 'a'),
@@ -254,7 +254,7 @@ function secure(P) {
     h('g', { 'data-fade': '0.26 0.35' }, path(`M${N.api[0]} ${N.api[1]} L${N.cert[0]} ${N.cert[1]} M${N.cert[0]} ${N.cert[1]} L${N.key[0]} ${N.key[1]}`, 'w')),
     h('g', { 'data-fade': '0.35 0.42 0.52 0.56' }, rect(N.legacy[0] - 42, N.legacy[1] - 24, 84, 48, 's dash')),
     h('g', { 'data-fade': '0.44 0.52' }, rect(N.legacy[0] - 34, N.legacy[1] - 70, 68, 26, 'w dash'), label(N.legacy[0] - 30, N.legacy[1] - 53, 'v2 proposed', { class: 'lbl tiny' })),
-    h('g', { 'data-fade': '0.53 0.6' }, path(`M${N.legacy[0] + 44} ${N.legacy[1] - 4} l8 8 l14 -16`, 'w'), label(N.legacy[0] + 72, N.legacy[1] + 4, 'Sample validated · demonstration', { class: 'lbl tiny' })),
+    h('g', { 'data-fade': '0.53 0.6' }, path(`M${N.legacy[0] + 44} ${N.legacy[1] - 4} l8 8 l14 -16`, 'w'), label(N.legacy[0] + 40, N.legacy[1] + 29, 'Sample validated · demonstration', { class: 'lbl tiny' })),
     h('g', { 'data-fade': '0.02 0.1' }, rect(318, 112, 456, 386, 'rear', { rx: 6, 'stroke-dasharray': '6 6' }), label(326, 106, 'Authorised estate · assessment boundary', { class: 'lbl tiny dim' })),
     path(`M${X} 0 V150 L${N.edge[0]} ${N.edge[1]} L${N.legacy[0]} ${N.legacy[1]}`, 's', { 'data-draw': '0.06 0.2' }),
     pulse(`M${X} 0 V150 L${N.edge[0]} ${N.edge[1]} L${N.legacy[0]} ${N.legacy[1]}`, 0.2, 0.34, 0.08),
@@ -269,7 +269,7 @@ function secure(P) {
   const phone = h('g', { 'data-fade': '0.85 0.9', class: 'part', 'data-part': 'one' },
     rect(500, 130, 120, 250, 'w fillk', { rx: 22 }), rect(510, 146, 100, 218, 'g', { rx: 12 }),
     rect(620, 210, 5, 34, 'sfill', { rx: 2 }),
-    label(460, 420, 'Q-Nexus ONE · concept study · research stage', { class: 'lbl tiny' }), circle(622, 227, 5, 'part-dot'));
+    label(430, 420, 'Q-Nexus ONE · concept study · research stage', { class: 'lbl tiny' }), circle(622, 227, 5, 'part-dot'));
   const svg = [estate, nexus, phone, exit(`M${X} 380 V1000`, 0.95)];
   return {
     id: 'secure', act: 'Act 4', name: 'Secure', still: P ?? 0.3,
