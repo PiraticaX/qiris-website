@@ -1,4 +1,10 @@
-node_modules
-dist
+node_modules/
+dist/
+dist-*/
+tests/results/
+*.log
+.env
+.env.*
+QIRIS-THE-SIGNAL-Website.zip
+QIRIS-THE-SIGNAL-Website.zip.sha256
 .DS_Store
-*.local

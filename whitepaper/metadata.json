@@ -1,0 +1,141 @@
+{
+  "_note": "Owner-approved metadata, verified 2026-12-21 against each PDF cover (title, whitepaper number, date) and page count. Papers are published by Aion-IA; QIRIS lists them with original credit. No abstracts are written here: add one only if Aion-IA supplies it.",
+  "mcea.pdf": {
+    "publish": true,
+    "title": "Multi-Channel Entanglement Based Authentication",
+    "paperNumber": "0001",
+    "date": "2025-05-04",
+    "pages": 9,
+    "authors": [
+      "B M Darshan Kumar"
+    ],
+    "publisher": "Aion-IA",
+    "category": "Cryptography",
+    "version": null,
+    "abstract": null,
+    "doi": null,
+    "relatedRoutes": [
+      "/technologies/quantum-key-distribution/",
+      "/systems/q-nexus/identity-and-trust/",
+      "/research/cryptographic-systems/"
+    ]
+  },
+  "qepf.pdf": {
+    "publish": true,
+    "title": "Quantum-Encoded Protein Fingerprints",
+    "paperNumber": "0002",
+    "date": "2025-06-01",
+    "pages": 9,
+    "authors": [
+      "B M Darshan Kumar"
+    ],
+    "publisher": "Aion-IA",
+    "category": "Life sciences",
+    "version": null,
+    "abstract": null,
+    "doi": null,
+    "relatedRoutes": [
+      "/industries/pharmaceuticals-and-drug-discovery/",
+      "/research/computational-science/"
+    ]
+  },
+  "QEMSO.pdf": {
+    "publish": true,
+    "title": "Quantum-Entangled Market Sentiment Oracle",
+    "paperNumber": "0003",
+    "date": "2025-08-10",
+    "pages": 7,
+    "authors": [
+      "B M Darshan Kumar",
+      "M Suraj"
+    ],
+    "publisher": "Aion-IA",
+    "category": "Finance",
+    "version": null,
+    "abstract": null,
+    "doi": null,
+    "relatedRoutes": [
+      "/industries/banking-and-finance/"
+    ]
+  },
+  "QVMS.pdf": {
+    "publish": true,
+    "title": "Quantum Viral Mutation Simulator",
+    "paperNumber": "0004",
+    "date": "2025-08-20",
+    "pages": 9,
+    "authors": [
+      "B M Darshan Kumar",
+      "M Suraj"
+    ],
+    "publisher": "Aion-IA",
+    "category": "Life sciences",
+    "version": null,
+    "abstract": null,
+    "doi": null,
+    "relatedRoutes": [
+      "/industries/pharmaceuticals-and-drug-discovery/",
+      "/research/computational-science/"
+    ]
+  },
+  "QPODT.pdf": {
+    "publish": true,
+    "title": "Quantum Portfolio Optimization with Decoherence Tracking",
+    "paperNumber": "0005",
+    "date": "2025-09-15",
+    "pages": 7,
+    "authors": [
+      "B M Darshan Kumar",
+      "M Suraj"
+    ],
+    "publisher": "Aion-IA",
+    "category": "Finance",
+    "version": null,
+    "abstract": null,
+    "doi": null,
+    "relatedRoutes": [
+      "/industries/banking-and-finance/",
+      "/systems/qio/"
+    ]
+  },
+  "QNRB.pdf": {
+    "publish": true,
+    "title": "Quantum Noise-Resilient Blockchain",
+    "paperNumber": "0006",
+    "date": "2025-09-30",
+    "pages": 11,
+    "authors": [
+      "B M Darshan Kumar",
+      "M Suraj"
+    ],
+    "publisher": "Aion-IA",
+    "category": "Cryptography",
+    "version": null,
+    "abstract": null,
+    "doi": null,
+    "relatedRoutes": [
+      "/research/cryptographic-systems/",
+      "/technologies/quantum-cybersecurity/"
+    ]
+  },
+  "QDSP.pdf": {
+    "publish": true,
+    "title": "Quantum Decoy Signature Protocol",
+    "paperNumber": "0007",
+    "date": "2025-09-30",
+    "pages": 12,
+    "authors": [
+      "B M Darshan Kumar",
+      "M Suraj"
+    ],
+    "publisher": "Aion-IA",
+    "category": "Cryptography",
+    "version": null,
+    "abstract": null,
+    "doi": null,
+    "relatedRoutes": [
+      "/technologies/quantum-cybersecurity/",
+      "/research/cryptographic-systems/"
+    ]
+  }
+}

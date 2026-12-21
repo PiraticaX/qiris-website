@@ -1,0 +1,60 @@
+# Build, verify and test on every push (including pushes that add/remove PDFs under whitepaper/**, which
+# regenerates the whitepaper index); deploy to GitHub Pages only from main, via the protected
+# "github-pages" environment (configure required reviewers in repo settings). Action versions are
+# pinned to major tags here — pin to full commit SHAs before enabling deployment.
+name: static-site
+on:
+  push:
+    branches: [main]
+    paths: ['content/**', 'src/**', 'assets/**', 'config/**', 'scripts/**', 'whitepaper/**', 'tests/**', 'package*.json', '.github/workflows/**']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm test
+      # Production builds (repository variable QIRIS_PRODUCTION=true) refuse an unconfigured or unreviewed
+      # enquiry endpoint. The endpoint is public configuration in config/site.json — no secrets are used.
+      - run: npm run build -- --base=${{ vars.QIRIS_BASE_PATH || '/' }} ${{ vars.QIRIS_PRODUCTION == 'true' && '--production' || '' }}
+      - run: npm run verify -- --base=${{ vars.QIRIS_BASE_PATH || '/' }}
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: test-results
+          path: tests/results/
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        with:
+          path: dist
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && vars.QIRIS_DEPLOY_ENABLED == 'true'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

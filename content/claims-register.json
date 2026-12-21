@@ -1,0 +1,185 @@
+{
+  "_note": "Every factual claim about QIRIS maps to an owner statement or is qualified. Status: verified | qualified | pending. Updated 2026-12-21 (revision): legal name, programme statuses, whitepapers.",
+  "claims": [
+    {
+      "id": "C01",
+      "phrase": "Headquarters: Electronic City, Bangalore, INDIA",
+      "source": "owner brief §1.1",
+      "status": "verified",
+      "pages": [
+        "/about/",
+        "/about/company-information/",
+        "/contact/",
+        "footer"
+      ]
+    },
+    {
+      "id": "C02",
+      "phrase": "Contact: info@qiris.in",
+      "source": "owner brief §1.1",
+      "status": "verified",
+      "pages": [
+        "all"
+      ]
+    },
+    {
+      "id": "C03",
+      "phrase": "Registered legal name: QIRIS Private Limited (brand: QIRIS)",
+      "source": "Owner confirmation, revision brief 2026-12-21",
+      "status": "verified",
+      "pages": [
+        "/privacy/",
+        "/terms/",
+        "/about/company-information/"
+      ],
+      "handling": "Used in footer, structured data (legalName), contact notice, privacy policy and terms. CIN, registered office address not supplied — not shown."
+    },
+    {
+      "id": "C04",
+      "phrase": "Aion-IA is the research origin / sister organisation",
+      "source": "owner brief §1.1",
+      "status": "verified",
+      "pages": [
+        "/about/origins/"
+      ],
+      "handling": "No ownership, merger or dates stated"
+    },
+    {
+      "id": "C05",
+      "phrase": "Q-Crypt — In organisational use",
+      "source": "Owner product update, revision brief 2026-12-21 (supersedes \"ongoing product development\")",
+      "status": "verified",
+      "pages": [
+        "/systems/q-crypt/",
+        "/about/roadmap/",
+        "home act 4"
+      ],
+      "handling": "Not every module claimed shipped; no customer references"
+    },
+    {
+      "id": "C06",
+      "phrase": "Q-Nexus — Research stage",
+      "source": "Owner product update 2026-12-21",
+      "status": "verified",
+      "pages": [
+        "/systems/q-nexus/*"
+      ]
+    },
+    {
+      "id": "C07",
+      "phrase": "Q-Atlas — Research stage",
+      "source": "Owner product update 2026-12-21",
+      "status": "verified",
+      "pages": [
+        "/systems/q-atlas/*"
+      ],
+      "handling": "No operational orbital hardware"
+    },
+    {
+      "id": "C08",
+      "phrase": "Q-Crypt, Q-Nexus, Q-Atlas described in DPIIT submissions; recognition not claimed",
+      "source": "owner brief §1.1",
+      "status": "qualified",
+      "pages": [
+        "/systems/"
+      ]
+    },
+    {
+      "id": "C09",
+      "phrase": "Photonic quantum computing hardware — Planned · development to commence soon",
+      "source": "Owner product update 2026-12-21",
+      "status": "verified",
+      "pages": [
+        "/systems/photonic-quantum-computer/*",
+        "home act 6"
+      ],
+      "handling": "No processor exists; visuals are architecture concept studies"
+    },
+    {
+      "id": "C10",
+      "phrase": "Q-Studio Live; Q-Learning Live · in ongoing development; Q-CORTEX Prototyping; PRISM-5 Prototyping",
+      "source": "Owner product update 2026-12-21",
+      "status": "verified",
+      "pages": [
+        "respective system pages"
+      ],
+      "handling": "Q-Studio public URL not supplied — no external link; contact CTA instead"
+    },
+    {
+      "id": "C11",
+      "phrase": "QIO — In organisational use",
+      "source": "Owner product update 2026-12-21",
+      "status": "verified",
+      "pages": [
+        "/systems/qio/"
+      ],
+      "handling": "No speed-up, advantage or customer claim"
+    },
+    {
+      "id": "C12",
+      "phrase": "Q-Nexus ONE design intent (camera-free, one red control, no ports, wireless charging, restricted comms, central policy)",
+      "source": "owner brief §1.1",
+      "status": "verified",
+      "pages": [
+        "/systems/q-nexus/one/",
+        "home act 4"
+      ],
+      "handling": "Concept study only"
+    },
+    {
+      "id": "C13",
+      "phrase": "Leadership biographies",
+      "source": "none supplied",
+      "status": "pending",
+      "pages": [
+        "/about/leadership/"
+      ],
+      "handling": "Governance principles only; no names"
+    },
+    {
+      "id": "C14",
+      "phrase": "Publications / patents / partners / customers",
+      "source": "none supplied",
+      "status": "pending",
+      "pages": [
+        "/research/publications/",
+        "/research/intellectual-property/",
+        "/work-with-us/engineering-partners/"
+      ],
+      "handling": "Peer-reviewed publications, patents, partners, customers: none listed. Whitepapers 0001–0007 listed separately with Aion-IA credit (C17)."
+    },
+    {
+      "id": "C15",
+      "phrase": "Scientific background statements (PQC standards, QKD limits, atom interferometry, etc.)",
+      "source": "Primary references linked on each page (NIST FIPS 203/204/205, NSA, NCSC, peer-reviewed papers)",
+      "status": "qualified",
+      "pages": [
+        "technology/research pages"
+      ],
+      "handling": "Links checked 2026-12-21; scientific reviewer sign-off pending"
+    },
+    {
+      "id": "C16",
+      "phrase": "Owner-confirmed status ≠ independently verified performance",
+      "source": "Revision brief §3.1",
+      "status": "qualified",
+      "pages": [
+        "/systems/",
+        "all programme pages",
+        "/terms/"
+      ],
+      "handling": "Systems index and Terms §2 say status describes the programme, not every feature, and is not a performance warranty"
+    },
+    {
+      "id": "C17",
+      "phrase": "Whitepapers 0001–0007 (mcea, qepf, QEMSO, QVMS, QPODT, QNRB, QDSP) by B M Darshan Kumar / M Suraj, published by Aion-IA, dated 2025-05-04 … 2025-09-30",
+      "source": "PDF covers and author lines, verified 2026-12-21; page counts verified from files",
+      "status": "verified",
+      "pages": [
+        "/whitepapers/",
+        "related industry/technology pages"
+      ],
+      "handling": "Original credit preserved; stated as research publications, not product evidence, peer review or IP transfer. No abstracts invented."
+    }
+  ]
+}

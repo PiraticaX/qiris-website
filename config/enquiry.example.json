@@ -1,0 +1,20 @@
+{
+  "_comment": "Example only \u2014 copy into config/site.json enquiry block after QIRIS creates and verifies the Formspree form. The form ID is public; never add API keys.",
+  "deliveryMode": "hosted",
+  "provider": "Formspree",
+  "endpoint": "https://formspree.io/f/REPLACE_WITH_REAL_FORM_ID",
+  "recipient": "info@qiris.in",
+  "providerConfigured": true,
+  "privacyReviewed": true,
+  "retentionReviewed": true,
+  "deliveryVerified": false,
+  "subjectMode": "dynamic",
+  "noticeVersion": "notice-1.0",
+  "requestTimeoutMs": 15000,
+  "responseContract": {
+    "accepted": "HTTP 2xx with JSON {\"ok\": true} (Formspree AJAX response, Accept: application/json)",
+    "rejected": "HTTP 4xx with JSON {\"errors\": [{\"field\",\"message\",\"code\"}]} \u2014 or {\"ok\": false, \"error\"} for a custom endpoint",
+    "rateLimited": "HTTP 429",
+    "unknown": "timeout, network failure, 5xx or unparseable body"
+  }
+}

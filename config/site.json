@@ -1,0 +1,41 @@
+{
+  "name": "QIRIS",
+  "legalName": "QIRIS Private Limited",
+  "legalNameVerified": false,
+  "legalNameSource": "Owner confirmation in revision brief, 2026-12-21. Registration identifiers (CIN etc.) not supplied.",
+  "tagline": "From photons to planetary systems.",
+  "siteUrl": "https://qiris.in",
+  "canonicalHostVerified": true,
+  "basePath": "/",
+  "headquarters": "Electronic City, Bangalore, INDIA",
+  "registeredOffice": null,
+  "email": "info@qiris.in",
+  "researchOrigin": "Aion-IA",
+  "language": "en",
+  "release": {
+    "indexing": false,
+    "production": false,
+    "note": "indexing=false emits noindex and a disallow-all robots.txt. production=true (or --production) makes the build refuse an incomplete enquiry setup. Flip either only after owner approval and legal review."
+  },
+  "enquiry": {
+    "deliveryMode": "hosted",
+    "provider": "Formspree",
+    "endpoint": "",
+    "recipient": "info@qiris.in",
+    "providerConfigured": false,
+    "privacyReviewed": false,
+    "retentionReviewed": false,
+    "deliveryVerified": false,
+    "subjectMode": "dynamic",
+    "noticeVersion": "notice-draft-0.2",
+    "requestTimeoutMs": 15000,
+    "_note": "endpoint is the PUBLIC Formspree form URL (https://formspree.io/f/<form-id>) or an owner-controlled HTTPS serverless endpoint. Never put credentials here. recipient is informational: routing to info@qiris.in is configured inside the provider account."
+  },
+  "storage": {
+    "motionPreferenceKey": "qiris-motion",
+    "entrySessionKey": "qiris-entry-seen"
+  },
+  "copyrightYear": "build",
+  "customDomain": "qiris.in",
+  "cin": null
+}

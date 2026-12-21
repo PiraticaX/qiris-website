@@ -1,0 +1,12 @@
+@media print {
+  html, body { background: #fff !important; color: #000 !important; }
+  .site-header, .directory, .site-footer, .cta-band, .rail, .cursor-dot, .skip-link, .hotspots, .home-tools, .form-actions, .entry, .toc { display: none !important; }
+  a { color: #000; }
+  .legal-body a[href^="http"]::after, .refs a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.8em; }
+  .legal-grid, .detail-body, .detail-hero { display: block !important; min-height: 0 !important; }
+  .draft-banner { border: 1px solid #000; }
+  .scene-svg .w, .scene-svg .g, .scene-svg .a { stroke: #000; }
+  .scene-svg .lbl { fill: #333; }
+  .chapter { height: auto !important; break-inside: avoid; }
+  .stage { position: static !important; height: auto !important; }
+}

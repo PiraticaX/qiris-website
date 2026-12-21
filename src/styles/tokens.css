@@ -1,0 +1,40 @@
+/* Kinetic Monochrome — Black is the universe. White is engineering. Red is activity. */
+@font-face { font-family: "Geist"; src: url("../fonts/Geist-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Geist"; src: url("../fonts/Geist-Medium.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Geist"; src: url("../fonts/Geist-SemiBold.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Geist"; src: url("../fonts/Geist-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "IBM Plex Mono"; src: url("../fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IBM Plex Mono"; src: url("../fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+
+:root {
+  --black: #000000;
+  --white: #F5F5F5;
+  --aluminium: #A0A0A0;
+  --structure: #292929;
+  --signal: #E33B42;
+  --line: #3a3a3a;          /* visible hairline on black (structure is too dark for some edges) */
+  --hidden-edge: #4d4d4d;
+
+  --sans: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --hdr-h: 72px;
+  --hdr-h-compact: 56px;
+  --side: clamp(20px, 6.25vw, 112px);
+  --maxw: 1600px;
+  --gutter: 24px;
+  --s1: 8px; --s2: 16px; --s3: 24px; --s4: 32px; --s5: 48px; --s6: 64px; --s7: 96px; --s8: 128px;
+
+  --fs-hero: clamp(2.375rem, 1.2rem + 4.6vw, 6.5rem);
+  --fs-scene: clamp(2.25rem, 1rem + 3vw, 4.25rem);
+  --fs-h1: clamp(2.25rem, 1.4rem + 2.6vw, 4rem);
+  --fs-h2: clamp(1.5rem, 1.15rem + 1vw, 2.25rem);
+  --fs-lede: clamp(1.0625rem, 1rem + 0.3vw, 1.3125rem);
+  --fs-body: clamp(1rem, 0.97rem + 0.12vw, 1.125rem);
+  --fs-mono: 0.8125rem;
+
+  --t-fast: 140ms;
+  --t-ui: 160ms;
+  --t-panel: 260ms;
+  --ease-out: cubic-bezier(.2, .7, .2, 1);
+}
