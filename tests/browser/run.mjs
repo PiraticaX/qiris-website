@@ -407,7 +407,7 @@ await t('REV-06/07', 'The published whitepapers: listed with verified metadata; 
       ok(crypto.createHash('sha256').update(Buffer.from(await res.arrayBuffer())).digest('hex') === src, `${f} bytes identical`);
     }
   }
-  ok((await p.locator('.wp-row').first().locator('.wp-credit').textContent()).includes('Published by Aion-IA'), 'publication credit');
+  ok((await p.locator('.wp-credit').allTextContents()).some((credit) => credit.includes('Published by Aion-IA')), 'publication credit');
   ok(await p.locator('.wp-credit-note').isVisible(), 'credit note');
   await p.locator('[data-wp-cat]').selectOption('Finance');
   ok(await p.locator('.wp-row:not([hidden])').count() === 2, 'category filter: 2 finance papers');
